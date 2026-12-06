@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal OBS Live Stream Segmenter OAuth integration — informational and policy pages.">
+<title>Application overview | Live Stream Segmenter — Personal Integration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Stream Segmenter / Personal</a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav></header>
+<main><article><span class="tag">PERSONAL USE · OBS STUDIO</span>
+<h1>Live Stream Segmenter — Personal Integration</h1>
+<p class="muted">OBS Studio for personal YouTube live stream management</p>
+<p>This page describes a private, owner-operated OAuth integration for the open-source <a href="https://github.com/kaito-tokyo/live-stream-segmenter">Live Stream Segmenter</a> plugin. The integration is used by its operator to manage the operator's own YouTube channel from OBS Studio. It is not offered as a public service or a downloadable distribution of the plugin.</p>
+<h2>What the integration does</h2>
+<ul><li>Creates and schedules YouTube live broadcast events.</li><li>Creates and binds a stream to its broadcast, checks stream status, starts and ends broadcasts, and prepares the next broadcast for long-running streams.</li><li>Uses operator-configured titles, descriptions, privacy settings and other supported broadcast metadata; it can upload an operator-selected thumbnail if configured.</li></ul>
+<h2>Google authorization</h2>
+<p>The desktop plugin connects to YouTube using the YouTube Data API v3 with the Google OAuth 2.0 permission <code>https://www.googleapis.com/auth/youtube.force-ssl</code>. Authorization is completed by the operator in Google's sign-in interface. This website does not request sign-in, tokens or API credentials.</p>
+<p class="callout">This integration is for the operator's own use only. It is independent of Google and YouTube; it is not endorsed by them or by the original plugin developer.</p>
+<h2>Policies</h2><ul><li><a href="privacy.html">Privacy Policy</a> — data accessed, used, stored and deleted.</li><li><a href="terms.html">Terms of Use</a> — intended use and applicable platform rules.</li></ul>
+<h2>Contact</h2><p>For questions about this personal integration, contact the operator through <a href="https://github.com/vaac">the operator's GitHub profile</a>. Do not share OAuth credentials, stream keys, or private channel data publicly.</p>
+</article></main>
+<footer>Personal integration · Not an official Google, YouTube, OBS Studio or upstream plugin website.</footer>
+</body>
+</html>
