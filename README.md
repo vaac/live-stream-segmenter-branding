@@ -21,8 +21,7 @@ Expected branding configuration:
 - Logo: leave blank
 - Data Access scope: https://www.googleapis.com/auth/youtube.force-ssl
 
-These are templates describing the intended private use of the upstream plugin version 1.1.4.
-Review the data-use and retention statements against your actual practices before publication.
+These pages describe the operator's personal integration of upstream plugin version 1.1.4. The operator is responsible for following the disclosed practices, including manual local API-data retention, revocation and deletion procedures. For privacy questions, use the OAuth consent screen's support email; the public repository's issue tracker is for non-sensitive queries only.
 For Google ownership verification, use the Search Console Domain property `haikaika.abrdns.com` and its DNS TXT verification record. Keep the DNS verification records for Google and GitHub in ClouDNS, together with the existing GitHub Pages DNS records. Preserve the existing HTML verification file for the previous URL-prefix property. Do not use someone else's domain or a placeholder privacy-policy URL.
 Publication and Google approval are separate; acceptance is not guaranteed. Do not include OAuth client JSON, tokens, real stream keys, or logs in the repository.
 
